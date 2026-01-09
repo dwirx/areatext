@@ -1,7 +1,18 @@
-const CACHE_NAME = 'textarea-2026-01-07'
+const CACHE_NAME = 'textarea-2026-01-09-modular'
 const ASSETS = [
   '/',
   '/qr',
+  '/css/styles.css',
+  '/js/app.js',
+  '/js/editor.js',
+  '/js/markdown.js',
+  '/js/storage.js',
+  '/js/download.js',
+  '/js/ui.js',
+  '/js/theme.js',
+  '/js/utils.js',
+  '/js/qrcode.min.js',
+  '/icons.svg',
 ]
 
 self.addEventListener('install', (event) => {

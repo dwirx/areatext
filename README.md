@@ -11,9 +11,23 @@ A _minimalist_ text editor that lives entirely in your browser and stores everyt
 - 🗜️ **Compression** – Your text gets compressed with deflate
 - 🔗 **URL hash** – Share your notes by copying a URL
 - 💕 **Style** – Customize the look with CSS via DevTools
+- 🎨 **Themes** – Light, Dark, and Auto (system) modes
+- 📦 **Modular** – Clean, maintainable codebase with ES6 modules
+
+## What's New (v2.0)
+
+The codebase has been completely refactored with a modular architecture:
+- ✨ **Theme Switcher** - Toggle between Light/Dark/Auto modes
+- 🧩 **Modular JavaScript** - Separated into logical ES6 modules
+- 🎨 **CSS Variables** - Easy theming with custom properties
+- 📁 **Better Organization** - Clear file structure with separate concerns
+- 🔧 **Easier Maintenance** - Each module has a single responsibility
+
+See [MODULAR.md](MODULAR.md) for details about the new architecture.
 
 ## Pro tips
 
+- Click the **Theme** button in the menu to switch between Light/Dark/Auto modes
 - Start your document with `# Title` to set a custom page title
 - Your data lives in localStorage AND the URL. Double the fun!
 - Add a `style` attribute to the `<article>` tag via DevTools. It'll be saved in the URL too!
